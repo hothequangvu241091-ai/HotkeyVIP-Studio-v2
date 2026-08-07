@@ -1,0 +1,10 @@
+logs/
+*.log
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.env
+*.tmp
+Thumbs.db
